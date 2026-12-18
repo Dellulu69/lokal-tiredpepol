@@ -1,0 +1,256 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact and visitor inquiries for Subangan Museum in Mati City, Davao Oriental.">
+  <meta name="theme-color" content="#155765">
+  <title>Contact | Subangan Museum</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">S</span>
+      <span>SUBANGAN<br>
+        <small style="font-weight:500;letter-spacing:.14em;font-size:.62rem">MUSEUM · MATI</small>
+      </span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+
+    <nav aria-label="Main navigation">
+      <ul class="nav-list" id="primary-nav">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../pages/about.html">About</a></li>
+        <li><a href="../pages/offerings.html">Exhibits</a></li>
+        <li><a href="../pages/gallery.html">Gallery</a></li>
+        <li><a href="../pages/contact.html" aria-current="page">Contact</a></li>
+        <li><a href="../pages/guide.html">Visitor Guide</a></li>
+        <li><a href="../pages/learning.html">Learning Corner</a></li>
+        <li><a href="../pages/credits.html">Photo Credits</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumbs">
+        <a href="../index.html">Home</a> / Contact
+      </div>
+
+      <span class="eyebrow">Get in touch</span>
+      <h1>Questions before your visit?</h1>
+      <p>
+        Find the museum's location and prepare an inquiry
+        before exploring the heritage of Davao Oriental.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container split">
+
+      <form id="contact-form" class="panel" novalidate>
+        <span class="eyebrow">We're here to help</span>
+        <h2>Visitor inquiry</h2>
+
+        <p>
+          Fill in the form below with your questions or
+          planned visit details.
+        </p>
+
+        <p class="notice">
+          <strong>Note:</strong> This is a student project demonstration.
+          The form checks your entries in the browser but does not
+          send or store messages.
+        </p>
+
+        <div class="form-grid">
+
+          <div class="form-field">
+            <label for="name">Full name</label>
+            <input
+              id="name"
+              name="name"
+              type="text"
+              placeholder="Enter your full name"
+              autocomplete="name"
+              required>
+            <span class="error" id="name-error"></span>
+          </div>
+
+          <div class="form-field">
+            <label for="email">Email address</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              placeholder="example@email.com"
+              autocomplete="email"
+              required>
+            <span class="error" id="email-error"></span>
+          </div>
+
+          <div class="form-field">
+            <label for="phone">Phone number (optional)</label>
+            <input
+              id="phone"
+              name="phone"
+              type="tel"
+              placeholder="Enter your phone number"
+              autocomplete="tel">
+            <span class="error" id="phone-error"></span>
+          </div>
+
+          <div class="form-field">
+            <label for="visit-date">Planned visit date</label>
+            <input
+              id="visit-date"
+              name="visit-date"
+              type="date">
+            <span class="error" id="visit-date-error"></span>
+          </div>
+
+          <div class="form-field full">
+            <label for="topic">Inquiry topic</label>
+            <select id="topic" name="topic" required>
+              <option value="">Choose a topic</option>
+              <option>Opening hours and admission</option>
+              <option>School or group visit</option>
+              <option>Exhibits and accessibility</option>
+              <option>Other question</option>
+            </select>
+            <span class="error" id="topic-error"></span>
+          </div>
+
+          <div class="form-field full">
+            <label for="message">Your message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="Write your question here..."
+              required></textarea>
+            <span class="error" id="message-error"></span>
+          </div>
+
+        </div>
+
+        <button class="button" type="submit">
+          Check inquiry
+        </button>
+
+        <p id="form-status" role="status" aria-live="polite"></p>
+      </form>
+
+      <aside>
+
+        <div class="panel">
+          <span class="eyebrow">Visit us</span>
+          <h2>Find the museum</h2>
+
+          <p>
+            <strong>Subangan Museum</strong><br>
+            Provincial Tourism Complex<br>
+            Mati City, Davao Oriental<br>
+            Philippines
+          </p>
+
+          <div class="divider"></div>
+
+          <p>
+            <strong>Phone listed by public directories</strong><br>
+            0916 553 4347
+          </p>
+
+          <p>
+            <small>
+              Please verify this contact number before relying on it.
+            </small>
+          </p>
+
+          <a
+            class="button secondary"
+            href="https://www.google.com/maps/search/?api=1&query=Subangan+Museum+Mati+Davao+Oriental"
+            target="_blank"
+            rel="noopener noreferrer">
+            Open map
+          </a>
+        </div>
+
+        <div class="panel" style="margin-top:1rem">
+          <span class="eyebrow">Before travelling</span>
+          <h3>Visitor information</h3>
+
+          <p>
+            Museum schedules, admission policies and visitor
+            arrangements may change. Contact the museum or the
+            Provincial Tourism Office to confirm the latest details.
+          </p>
+
+          <a href="../pages/guide.html">
+            Read the visitor guide →
+          </a>
+        </div>
+
+      </aside>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <div>
+        <h3>SUBANGAN MUSEUM</h3>
+        <p>
+          A window into the natural, cultural and historical
+          heritage of Davao Oriental.
+        </p>
+      </div>
+
+      <div>
+        <h3>VISIT</h3>
+        <p>
+          Provincial Tourism Complex<br>
+          Mati City, Davao Oriental, Philippines
+        </p>
+      </div>
+
+      <div>
+        <h3>EXPLORE</h3>
+        <p>
+          <a href="../pages/offerings.html">Exhibits</a><br>
+          <a href="../pages/guide.html">Visitor Guide</a><br>
+          <a href="../pages/contact.html">Contact</a><br>
+          <a href="../pages/credits.html">Photo Credits</a>
+        </p>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      © <span id="year"></span> Subangan Museum student project ·
+      Unofficial educational website. Verify visitor details before travelling.
+    </div>
+
+  </div>
+</footer>
+
+<script src="../js/app.js" defer></script>
+</body>
+</html>

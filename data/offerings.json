@@ -1,0 +1,75 @@
+
+[
+  {
+    "id": 1,
+    "name": "Davor, the Sperm Whale",
+    "category": "Nature",
+    "detail": "Discover the story of the sperm whale whose preserved skeleton became the museum's iconic centerpiece.",
+    "image": "images/davor.jpg",
+    "tags": ["marine life", "biodiversity", "whale"]
+  },
+  {
+    "id": 2,
+    "name": "Mount Hamiguitan",
+    "category": "Nature",
+    "detail": "Explore interpretive stories about the mountain range and its distinctive ecosystems.",
+    "image": "images/mountain.jpg",
+    "tags": ["UNESCO", "mountain", "forest"]
+  },
+  {
+    "id": 3,
+    "name": "Forest and Wildlife",
+    "category": "Nature",
+    "detail": "Learn about native plants, animals and the importance of protecting habitats.",
+    "image": "images/wildlife.jpg",
+    "tags": ["wildlife", "flora", "fauna"]
+  },
+  {
+    "id": 4,
+    "name": "Marine Biodiversity",
+    "category": "Nature",
+    "detail": "Discover coastal and marine life connected with Davao Oriental's waters.",
+    "image": "images/hero-coast.jpg",
+    "tags": ["ocean", "coast", "marine"]
+  },
+  {
+    "id": 5,
+    "name": "Mandaya Heritage",
+    "category": "Culture",
+    "detail": "Explore stories and material culture associated with Mandaya communities.",
+    "image": "images/culture.jpg",
+    "tags": ["Mandaya", "tradition", "community"]
+  },
+  {
+    "id": 6,
+    "name": "Kalagan Heritage",
+    "category": "Culture",
+    "detail": "Learn about Kalagan culture, community life and heritage.",
+    "image": "images/kalagan.jpg",
+    "tags": ["Kalagan", "tradition", "community"]
+  },
+  {
+    "id": 7,
+    "name": "Local Ways of Life",
+    "category": "Culture",
+    "detail": "Consider how tools, clothing, livelihoods and knowledge express cultural identity.",
+    "image": "images/livelihood.jpg",
+    "tags": ["daily life", "craft", "identity"]
+  },
+  {
+    "id": 8,
+    "name": "Davao Oriental Through Time",
+    "category": "History",
+    "detail": "Discover historical stories and events that shaped the province.",
+    "image": "images/history.jpg",
+    "tags": ["history", "province", "archives"]
+  },
+  {
+    "id": 9,
+    "name": "Remembering Typhoon Pablo",
+    "category": "History",
+    "detail": "Reflect on the impact of Typhoon Pablo in 2012 and the resilience of affected communities.",
+    "image": "images/pablo.jpg",
+    "tags": ["Pablo", "memory", "resilience"]
+  }
+]
